@@ -42977,3 +42977,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-04,15:00,viernes,Salida Coatepec,50,52,0.96,fluido,,tramo
 2026-12-04,15:00,viernes,Terminal CAXA,10,17,0.59,moderado,,tramo
 2026-12-04,15:00,viernes,Av Federalismo,10,26,0.38,congestionado,,tramo
+2026-12-04,16:00,viernes,Centro,15,16,0.91,fluido,,tramo
+2026-12-04,16:00,viernes,Av Lazaro Cardenas,45,66,0.68,moderado,,tramo
+2026-12-04,16:00,viernes,Av Avila Camacho,5,42,0.12,congestionado,,tramo
+2026-12-04,16:00,viernes,Av Rebsamen,10,15,0.67,moderado,,tramo
+2026-12-04,16:00,viernes,Av Xalapa,15,41,0.37,congestionado,,tramo
+2026-12-04,16:00,viernes,Av Americas,10,21,0.47,congestionado,,tramo
+2026-12-04,16:00,viernes,Av 20 de Noviembre,5,16,0.32,congestionado,,tramo
+2026-12-04,16:00,viernes,Av Araucarias,5,42,0.12,congestionado,,tramo
+2026-12-04,16:00,viernes,Av Murillo Vidal,10,21,0.47,congestionado,,tramo
+2026-12-04,16:00,viernes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Circuito Presidentes,15,47,0.32,congestionado,,tramo
+2026-12-04,16:00,viernes,Blvd Las Trancas,15,68,0.22,congestionado,,tramo
+2026-12-04,16:00,viernes,Camino Antiguo Coatepec,40,43,0.94,fluido,,tramo
+2026-12-04,16:00,viernes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Plaza Americas,60,71,0.84,fluido,,tramo
+2026-12-04,16:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Banderilla,30,64,0.47,congestionado,,tramo
+2026-12-04,16:00,viernes,El Castillo,20,20,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Casa Blanca,30,34,0.87,fluido,,tramo
+2026-12-04,16:00,viernes,Los Sauces,10,23,0.44,congestionado,,tramo
+2026-12-04,16:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-04,16:00,viernes,Salida Coatepec,50,51,0.98,fluido,,tramo
+2026-12-04,16:00,viernes,Terminal CAXA,15,21,0.71,moderado,,tramo
+2026-12-04,16:00,viernes,Av Federalismo,10,24,0.42,congestionado,,tramo
