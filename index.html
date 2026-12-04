@@ -225,7 +225,7 @@
 <div id="routes"></div>
 
 <footer>
-  Datos: TomTom Traffic · muestreo cada 30 min desde la A1 · fuente
+  Datos: TomTom Traffic · una muestra por hora · fuente
   <a href="https://github.com/danielcruzrmx/xalapa-trafico-log/blob/main/data/trafico_xalapa.csv" target="_blank" rel="noopener">CSV</a><br>
   Se actualiza solo cada 3 min. Nivel = velocidad actual ÷ velocidad en flujo libre.
 </footer>
@@ -460,11 +460,11 @@ function render(rows){
   });
   const lastTs = rows[rows.length-1].ts;
   const now = rows.filter(r=>r.ts===lastTs);
-  const nZonas = new Set(rows.map(r=>r.zona)).size;
+  const nZonas = now.length;
   const cong = now.filter(r=>r.nivel==="congestionado").length;
   const validNow = now.filter(r=>isFinite(r.ratio)&&r.nivel!=="cerrado"&&r.nivel!=="error");
   const avgNow = validNow.reduce((a,r)=>a+r.ratio,0)/(validNow.length||1);
-  const slow = [...now].filter(r=>isFinite(r.ratio)).sort((a,b)=>a.ratio-b.ratio)[0];
+  const slow = [...validNow].sort((a,b)=>a.ratio-b.ratio)[0];
 
   $("#status").textContent = "En vivo · última muestra "+lastTs+" (hora Xalapa)";
   $("#meta").textContent = rows.length+" muestras · "+nZonas+" zonas";
@@ -475,7 +475,7 @@ function render(rows){
     ["Zonas congestionadas", cong+"<small>/"+now.length+"</small>", "ahora mismo"],
     ["Velocidad vs libre", Math.round(avgNow*100)+"<small>%</small>", "promedio ahora"],
     ["Zona más lenta", slow?slow.zona:"—", slow?fmtInt(slow.cs)+"/"+fmtInt(slow.ff)+" km/h":""],
-    ["Muestras totales", rows.length, "esta semana"],
+    ["Muestras totales", rows.length.toLocaleString("es-MX"), "desde el "+rows[0].fecha_local],
   ];
   let html = '<div class="grid kpis">'+kpis.map(k=>
     `<div class="card kpi"><div class="label">${k[0]}</div><div class="val">${k[1]}</div><div class="sub" style="margin-top:6px">${k[2]}</div></div>`
@@ -493,7 +493,10 @@ function render(rows){
 
   // Congestión promedio por hora del día
   const byHour = {};
-  rows.filter(r=>isFinite(r.ratio)&&r.nivel!=="cerrado"&&r.nivel!=="error").forEach(r=>{
+  // Desde el 4-dic-2026 cada zona se mide en su calle real (notas="tramo"). Con 7 días de eso se deja de usar lo anterior.
+  const tramo = rows.filter(r=>r.notas==="tramo");
+  const base = new Set(tramo.map(r=>r.fecha_local)).size>=7 ? tramo : rows.filter(r=>r.notas!=="tramo");
+  base.filter(r=>isFinite(r.ratio)&&r.nivel!=="cerrado"&&r.nivel!=="error").forEach(r=>{
     (byHour[r.hour]=byHour[r.hour]||[]).push(r.ratio);
   });
   const hours = Object.keys(byHour).map(Number).sort((a,b)=>a-b);
