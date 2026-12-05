@@ -43029,3 +43029,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-04,17:00,viernes,Salida Coatepec,50,50,1.0,fluido,,tramo
 2026-12-04,17:00,viernes,Terminal CAXA,10,22,0.45,congestionado,,tramo
 2026-12-04,17:00,viernes,Av Federalismo,15,23,0.64,moderado,,tramo
+2026-12-04,18:00,viernes,Centro,10,12,0.85,fluido,,tramo
+2026-12-04,18:00,viernes,Av Lazaro Cardenas,15,71,0.21,congestionado,,tramo
+2026-12-04,18:00,viernes,Av Avila Camacho,5,28,0.18,congestionado,,tramo
+2026-12-04,18:00,viernes,Av Rebsamen,10,15,0.66,moderado,,tramo
+2026-12-04,18:00,viernes,Av Xalapa,20,34,0.59,moderado,,tramo
+2026-12-04,18:00,viernes,Av Americas,20,24,0.85,fluido,,tramo
+2026-12-04,18:00,viernes,Av 20 de Noviembre,10,18,0.57,moderado,,tramo
+2026-12-04,18:00,viernes,Av Araucarias,10,32,0.31,congestionado,,tramo
+2026-12-04,18:00,viernes,Av Murillo Vidal,15,22,0.67,moderado,,tramo
+2026-12-04,18:00,viernes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Circuito Presidentes,25,44,0.57,moderado,,tramo
+2026-12-04,18:00,viernes,Blvd Las Trancas,25,74,0.34,congestionado,,tramo
+2026-12-04,18:00,viernes,Camino Antiguo Coatepec,40,43,0.93,fluido,,tramo
+2026-12-04,18:00,viernes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Plaza Americas,55,74,0.74,moderado,,tramo
+2026-12-04,18:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Banderilla,35,44,0.79,fluido,,tramo
+2026-12-04,18:00,viernes,El Castillo,20,20,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Casa Blanca,30,38,0.8,fluido,,tramo
+2026-12-04,18:00,viernes,Los Sauces,5,38,0.13,congestionado,,tramo
+2026-12-04,18:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-04,18:00,viernes,Salida Coatepec,40,43,0.94,fluido,,tramo
+2026-12-04,18:00,viernes,Terminal CAXA,15,22,0.67,moderado,,tramo
+2026-12-04,18:00,viernes,Av Federalismo,10,29,0.35,congestionado,,tramo
