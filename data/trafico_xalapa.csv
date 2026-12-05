@@ -43055,3 +43055,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-04,18:00,viernes,Salida Coatepec,40,43,0.94,fluido,,tramo
 2026-12-04,18:00,viernes,Terminal CAXA,15,22,0.67,moderado,,tramo
 2026-12-04,18:00,viernes,Av Federalismo,10,29,0.35,congestionado,,tramo
+2026-12-04,19:00,viernes,Centro,5,19,0.27,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Lazaro Cardenas,15,83,0.18,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Avila Camacho,5,36,0.14,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Rebsamen,10,14,0.71,moderado,,tramo
+2026-12-04,19:00,viernes,Av Xalapa,15,31,0.48,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Americas,15,24,0.62,moderado,,tramo
+2026-12-04,19:00,viernes,Av 20 de Noviembre,5,17,0.29,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Araucarias,10,23,0.44,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Murillo Vidal,5,12,0.4,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Ruiz Cortines,30,34,0.89,fluido,,tramo
+2026-12-04,19:00,viernes,Circuito Presidentes,20,48,0.42,congestionado,,tramo
+2026-12-04,19:00,viernes,Blvd Las Trancas,10,67,0.15,congestionado,,tramo
+2026-12-04,19:00,viernes,Camino Antiguo Coatepec,40,42,0.95,fluido,,tramo
+2026-12-04,19:00,viernes,Camino al Sumidero,20,27,0.75,fluido,,tramo
+2026-12-04,19:00,viernes,Xalapa 2000,25,27,0.94,fluido,,tramo
+2026-12-04,19:00,viernes,Plaza Americas,50,70,0.71,moderado,,tramo
+2026-12-04,19:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-04,19:00,viernes,Banderilla,35,47,0.75,fluido,,tramo
+2026-12-04,19:00,viernes,El Castillo,20,20,1.0,fluido,,tramo
+2026-12-04,19:00,viernes,Casa Blanca,30,37,0.81,fluido,,tramo
+2026-12-04,19:00,viernes,Los Sauces,5,22,0.23,congestionado,,tramo
+2026-12-04,19:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-04,19:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-04,19:00,viernes,Salida Coatepec,45,45,1.0,fluido,,tramo
+2026-12-04,19:00,viernes,Terminal CAXA,5,16,0.32,congestionado,,tramo
+2026-12-04,19:00,viernes,Av Federalismo,10,20,0.49,congestionado,,tramo
