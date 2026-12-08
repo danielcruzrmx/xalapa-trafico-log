@@ -44303,3 +44303,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-07,21:00,lunes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-07,21:00,lunes,Terminal CAXA,20,22,0.93,fluido,,tramo
 2026-12-07,21:00,lunes,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Centro,15,15,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Lazaro Cardenas,55,55,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Avila Camacho,25,25,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Rebsamen,10,10,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Xalapa,30,30,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Americas,25,25,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av 20 de Noviembre,20,20,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Araucarias,30,30,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Murillo Vidal,15,15,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Circuito Presidentes,40,43,0.93,fluido,,tramo
+2026-12-07,22:00,lunes,Blvd Las Trancas,60,60,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Camino Antiguo Coatepec,40,40,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Plaza Americas,10,77,0.13,congestionado,,tramo
+2026-12-07,22:00,lunes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Banderilla,45,45,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Casa Blanca,40,40,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Los Sauces,30,30,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Terminal CAXA,20,20,1.0,fluido,,tramo
+2026-12-07,22:00,lunes,Av Federalismo,15,24,0.63,moderado,,tramo
