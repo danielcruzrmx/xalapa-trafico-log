@@ -44797,3 +44797,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-09,06:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-09,06:00,miercoles,Terminal CAXA,20,20,1.0,fluido,,tramo
 2026-12-09,06:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Centro,15,15,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Lazaro Cardenas,55,55,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Avila Camacho,15,26,0.58,moderado,,tramo
+2026-12-09,07:00,miercoles,Av Rebsamen,10,10,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Xalapa,30,30,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Americas,25,25,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av 20 de Noviembre,20,20,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Araucarias,30,30,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Murillo Vidal,15,15,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Circuito Presidentes,40,43,0.92,fluido,,tramo
+2026-12-09,07:00,miercoles,Blvd Las Trancas,55,60,0.91,fluido,,tramo
+2026-12-09,07:00,miercoles,Camino Antiguo Coatepec,40,40,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Banderilla,55,62,0.89,fluido,,tramo
+2026-12-09,07:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Casa Blanca,40,40,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Los Sauces,25,30,0.82,fluido,,tramo
+2026-12-09,07:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Terminal CAXA,20,20,1.0,fluido,,tramo
+2026-12-09,07:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
