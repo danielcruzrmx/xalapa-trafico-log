@@ -44849,3 +44849,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-09,08:00,miercoles,Salida Coatepec,30,32,0.95,fluido,,tramo
 2026-12-09,08:00,miercoles,Terminal CAXA,15,19,0.8,fluido,,tramo
 2026-12-09,08:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Centro,15,16,0.95,fluido,,tramo
+2026-12-09,09:00,miercoles,Av Lazaro Cardenas,15,65,0.23,congestionado,,tramo
+2026-12-09,09:00,miercoles,Av Avila Camacho,20,36,0.55,moderado,,tramo
+2026-12-09,09:00,miercoles,Av Rebsamen,10,12,0.85,fluido,,tramo
+2026-12-09,09:00,miercoles,Av Xalapa,25,33,0.75,fluido,,tramo
+2026-12-09,09:00,miercoles,Av Americas,10,26,0.38,congestionado,,tramo
+2026-12-09,09:00,miercoles,Av 20 de Noviembre,5,12,0.42,congestionado,,tramo
+2026-12-09,09:00,miercoles,Av Araucarias,10,26,0.39,congestionado,,tramo
+2026-12-09,09:00,miercoles,Av Murillo Vidal,15,21,0.7,moderado,,tramo
+2026-12-09,09:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Circuito Presidentes,25,41,0.61,moderado,,tramo
+2026-12-09,09:00,miercoles,Blvd Las Trancas,45,62,0.73,moderado,,tramo
+2026-12-09,09:00,miercoles,Camino Antiguo Coatepec,40,40,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Camino al Sumidero,25,28,0.88,fluido,,tramo
+2026-12-09,09:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Plaza Americas,55,71,0.78,fluido,,tramo
+2026-12-09,09:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Banderilla,40,46,0.87,fluido,,tramo
+2026-12-09,09:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Casa Blanca,35,41,0.86,fluido,,tramo
+2026-12-09,09:00,miercoles,Los Sauces,10,26,0.39,congestionado,,tramo
+2026-12-09,09:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-09,09:00,miercoles,Terminal CAXA,10,18,0.56,moderado,,tramo
+2026-12-09,09:00,miercoles,Av Federalismo,15,21,0.7,moderado,,tramo
