@@ -44823,3 +44823,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-09,07:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-09,07:00,miercoles,Terminal CAXA,20,20,1.0,fluido,,tramo
 2026-12-09,07:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Centro,15,16,0.92,fluido,,tramo
+2026-12-09,08:00,miercoles,Av Lazaro Cardenas,35,71,0.49,congestionado,,tramo
+2026-12-09,08:00,miercoles,Av Avila Camacho,25,30,0.83,fluido,,tramo
+2026-12-09,08:00,miercoles,Av Rebsamen,10,12,0.81,fluido,,tramo
+2026-12-09,08:00,miercoles,Av Xalapa,20,38,0.53,moderado,,tramo
+2026-12-09,08:00,miercoles,Av Americas,15,22,0.69,moderado,,tramo
+2026-12-09,08:00,miercoles,Av 20 de Noviembre,10,27,0.37,congestionado,,tramo
+2026-12-09,08:00,miercoles,Av Araucarias,15,27,0.56,moderado,,tramo
+2026-12-09,08:00,miercoles,Av Murillo Vidal,10,13,0.75,fluido,,tramo
+2026-12-09,08:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Circuito Presidentes,35,45,0.77,fluido,,tramo
+2026-12-09,08:00,miercoles,Blvd Las Trancas,25,69,0.36,congestionado,,tramo
+2026-12-09,08:00,miercoles,Camino Antiguo Coatepec,40,43,0.94,fluido,,tramo
+2026-12-09,08:00,miercoles,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Banderilla,40,55,0.73,moderado,,tramo
+2026-12-09,08:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Casa Blanca,20,38,0.52,moderado,,tramo
+2026-12-09,08:00,miercoles,Los Sauces,20,31,0.64,moderado,,tramo
+2026-12-09,08:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-09,08:00,miercoles,Salida Coatepec,30,32,0.95,fluido,,tramo
+2026-12-09,08:00,miercoles,Terminal CAXA,15,19,0.8,fluido,,tramo
+2026-12-09,08:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
