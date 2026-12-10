@@ -45083,3 +45083,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-09,17:00,miercoles,Salida Coatepec,30,31,0.97,fluido,,tramo
 2026-12-09,17:00,miercoles,Terminal CAXA,15,19,0.77,fluido,,tramo
 2026-12-09,17:00,miercoles,Av Federalismo,10,28,0.36,congestionado,,tramo
+2026-12-09,18:00,miercoles,Centro,5,17,0.29,congestionado,,tramo
+2026-12-09,18:00,miercoles,Av Lazaro Cardenas,10,83,0.12,congestionado,,tramo
+2026-12-09,18:00,miercoles,Av Avila Camacho,25,27,0.93,fluido,,tramo
+2026-12-09,18:00,miercoles,Av Rebsamen,10,11,0.91,fluido,,tramo
+2026-12-09,18:00,miercoles,Av Xalapa,25,36,0.7,moderado,,tramo
+2026-12-09,18:00,miercoles,Av Americas,10,26,0.39,congestionado,,tramo
+2026-12-09,18:00,miercoles,Av 20 de Noviembre,5,20,0.25,congestionado,,tramo
+2026-12-09,18:00,miercoles,Av Araucarias,15,20,0.75,fluido,,tramo
+2026-12-09,18:00,miercoles,Av Murillo Vidal,5,21,0.24,congestionado,,tramo
+2026-12-09,18:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Circuito Presidentes,20,44,0.45,congestionado,,tramo
+2026-12-09,18:00,miercoles,Blvd Las Trancas,10,53,0.19,congestionado,,tramo
+2026-12-09,18:00,miercoles,Camino Antiguo Coatepec,40,43,0.93,fluido,,tramo
+2026-12-09,18:00,miercoles,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Plaza Americas,55,72,0.76,fluido,,tramo
+2026-12-09,18:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Banderilla,55,60,0.91,fluido,,tramo
+2026-12-09,18:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Casa Blanca,35,40,0.88,fluido,,tramo
+2026-12-09,18:00,miercoles,Los Sauces,5,24,0.21,congestionado,,tramo
+2026-12-09,18:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-09,18:00,miercoles,Terminal CAXA,10,16,0.64,moderado,,tramo
+2026-12-09,18:00,miercoles,Av Federalismo,10,23,0.43,congestionado,,tramo
