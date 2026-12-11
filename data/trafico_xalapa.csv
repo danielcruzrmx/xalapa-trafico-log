@@ -45889,3 +45889,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-11,14:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-11,14:00,viernes,Terminal CAXA,15,24,0.63,moderado,,tramo
 2026-12-11,14:00,viernes,Av Federalismo,10,23,0.44,congestionado,,tramo
+2026-12-11,15:00,viernes,Centro,10,15,0.68,moderado,,tramo
+2026-12-11,15:00,viernes,Av Lazaro Cardenas,15,62,0.24,congestionado,,tramo
+2026-12-11,15:00,viernes,Av Avila Camacho,5,28,0.18,congestionado,,tramo
+2026-12-11,15:00,viernes,Av Rebsamen,10,14,0.72,moderado,,tramo
+2026-12-11,15:00,viernes,Av Xalapa,15,33,0.46,congestionado,,tramo
+2026-12-11,15:00,viernes,Av Americas,10,30,0.33,congestionado,,tramo
+2026-12-11,15:00,viernes,Av 20 de Noviembre,5,21,0.24,congestionado,,tramo
+2026-12-11,15:00,viernes,Av Araucarias,5,23,0.22,congestionado,,tramo
+2026-12-11,15:00,viernes,Av Murillo Vidal,10,19,0.54,moderado,,tramo
+2026-12-11,15:00,viernes,Av Ruiz Cortines,35,38,0.92,fluido,,tramo
+2026-12-11,15:00,viernes,Circuito Presidentes,20,48,0.42,congestionado,,tramo
+2026-12-11,15:00,viernes,Blvd Las Trancas,25,68,0.37,congestionado,,tramo
+2026-12-11,15:00,viernes,Camino Antiguo Coatepec,40,43,0.92,fluido,,tramo
+2026-12-11,15:00,viernes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Plaza Americas,55,71,0.77,fluido,,tramo
+2026-12-11,15:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Banderilla,45,48,0.93,fluido,,tramo
+2026-12-11,15:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Casa Blanca,10,43,0.23,congestionado,,tramo
+2026-12-11,15:00,viernes,Los Sauces,15,31,0.48,congestionado,,tramo
+2026-12-11,15:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-11,15:00,viernes,Terminal CAXA,10,19,0.53,moderado,,tramo
+2026-12-11,15:00,viernes,Av Federalismo,5,20,0.25,congestionado,,tramo
