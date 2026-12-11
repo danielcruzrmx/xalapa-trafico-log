@@ -45863,3 +45863,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-11,13:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-11,13:00,viernes,Terminal CAXA,10,16,0.61,moderado,,tramo
 2026-12-11,13:00,viernes,Av Federalismo,20,25,0.79,fluido,,tramo
+2026-12-11,14:00,viernes,Centro,15,16,0.93,fluido,,tramo
+2026-12-11,14:00,viernes,Av Lazaro Cardenas,5,50,0.1,congestionado,,tramo
+2026-12-11,14:00,viernes,Av Avila Camacho,5,25,0.2,congestionado,,tramo
+2026-12-11,14:00,viernes,Av Rebsamen,10,13,0.79,fluido,,tramo
+2026-12-11,14:00,viernes,Av Xalapa,10,32,0.31,congestionado,,tramo
+2026-12-11,14:00,viernes,Av Americas,5,17,0.3,congestionado,,tramo
+2026-12-11,14:00,viernes,Av 20 de Noviembre,5,26,0.19,congestionado,,tramo
+2026-12-11,14:00,viernes,Av Araucarias,10,24,0.42,congestionado,,tramo
+2026-12-11,14:00,viernes,Av Murillo Vidal,15,21,0.7,moderado,,tramo
+2026-12-11,14:00,viernes,Av Ruiz Cortines,35,35,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Circuito Presidentes,30,48,0.63,moderado,,tramo
+2026-12-11,14:00,viernes,Blvd Las Trancas,25,62,0.4,congestionado,,tramo
+2026-12-11,14:00,viernes,Camino Antiguo Coatepec,40,43,0.92,fluido,,tramo
+2026-12-11,14:00,viernes,Camino al Sumidero,25,27,0.92,fluido,,tramo
+2026-12-11,14:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Plaza Americas,25,69,0.36,congestionado,,tramo
+2026-12-11,14:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Banderilla,40,44,0.91,fluido,,tramo
+2026-12-11,14:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Casa Blanca,15,41,0.37,congestionado,,tramo
+2026-12-11,14:00,viernes,Los Sauces,10,29,0.34,congestionado,,tramo
+2026-12-11,14:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-11,14:00,viernes,Terminal CAXA,15,24,0.63,moderado,,tramo
+2026-12-11,14:00,viernes,Av Federalismo,10,23,0.44,congestionado,,tramo
