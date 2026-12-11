@@ -45941,3 +45941,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-11,16:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-11,16:00,viernes,Terminal CAXA,10,22,0.45,congestionado,,tramo
 2026-12-11,16:00,viernes,Av Federalismo,10,27,0.37,congestionado,,tramo
+2026-12-11,17:00,viernes,Centro,10,21,0.48,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Lazaro Cardenas,25,60,0.42,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Avila Camacho,5,22,0.23,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Rebsamen,10,17,0.6,moderado,,tramo
+2026-12-11,17:00,viernes,Av Xalapa,15,41,0.37,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Americas,15,24,0.63,moderado,,tramo
+2026-12-11,17:00,viernes,Av 20 de Noviembre,5,12,0.4,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Araucarias,5,16,0.31,congestionado,,tramo
+2026-12-11,17:00,viernes,Av Murillo Vidal,15,24,0.63,moderado,,tramo
+2026-12-11,17:00,viernes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Circuito Presidentes,15,52,0.29,congestionado,,tramo
+2026-12-11,17:00,viernes,Blvd Las Trancas,35,62,0.56,moderado,,tramo
+2026-12-11,17:00,viernes,Camino Antiguo Coatepec,45,45,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Banderilla,45,59,0.76,fluido,,tramo
+2026-12-11,17:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Casa Blanca,20,32,0.62,moderado,,tramo
+2026-12-11,17:00,viernes,Los Sauces,20,31,0.65,moderado,,tramo
+2026-12-11,17:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-11,17:00,viernes,Salida Coatepec,30,31,0.98,fluido,,tramo
+2026-12-11,17:00,viernes,Terminal CAXA,15,22,0.68,moderado,,tramo
+2026-12-11,17:00,viernes,Av Federalismo,10,17,0.59,moderado,,tramo
