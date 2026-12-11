@@ -45577,3 +45577,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-10,19:00,jueves,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-10,19:00,jueves,Terminal CAXA,10,19,0.52,moderado,,tramo
 2026-12-10,19:00,jueves,Av Federalismo,5,29,0.17,congestionado,,tramo
+2026-12-10,20:00,jueves,Centro,15,20,0.75,fluido,,tramo
+2026-12-10,20:00,jueves,Av Lazaro Cardenas,30,68,0.44,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Avila Camacho,10,29,0.34,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Rebsamen,10,14,0.69,moderado,,tramo
+2026-12-10,20:00,jueves,Av Xalapa,15,34,0.44,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Americas,15,21,0.7,moderado,,tramo
+2026-12-10,20:00,jueves,Av 20 de Noviembre,10,17,0.59,moderado,,tramo
+2026-12-10,20:00,jueves,Av Araucarias,10,23,0.44,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Murillo Vidal,5,20,0.25,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Circuito Presidentes,30,43,0.7,moderado,,tramo
+2026-12-10,20:00,jueves,Blvd Las Trancas,35,67,0.52,moderado,,tramo
+2026-12-10,20:00,jueves,Camino Antiguo Coatepec,40,44,0.9,fluido,,tramo
+2026-12-10,20:00,jueves,Camino al Sumidero,25,26,0.95,fluido,,tramo
+2026-12-10,20:00,jueves,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Plaza Americas,55,71,0.77,fluido,,tramo
+2026-12-10,20:00,jueves,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Banderilla,30,55,0.55,moderado,,tramo
+2026-12-10,20:00,jueves,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Casa Blanca,40,40,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Los Sauces,5,20,0.25,congestionado,,tramo
+2026-12-10,20:00,jueves,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-10,20:00,jueves,Terminal CAXA,5,17,0.29,congestionado,,tramo
+2026-12-10,20:00,jueves,Av Federalismo,10,17,0.58,moderado,,tramo
