@@ -46019,3 +46019,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-11,19:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-11,19:00,viernes,Terminal CAXA,10,20,0.51,moderado,,tramo
 2026-12-11,19:00,viernes,Av Federalismo,5,38,0.13,congestionado,,tramo
+2026-12-11,20:00,viernes,Centro,10,17,0.59,moderado,,tramo
+2026-12-11,20:00,viernes,Av Lazaro Cardenas,40,59,0.68,moderado,,tramo
+2026-12-11,20:00,viernes,Av Avila Camacho,5,29,0.17,congestionado,,tramo
+2026-12-11,20:00,viernes,Av Rebsamen,10,18,0.56,moderado,,tramo
+2026-12-11,20:00,viernes,Av Xalapa,20,30,0.67,moderado,,tramo
+2026-12-11,20:00,viernes,Av Americas,15,24,0.62,moderado,,tramo
+2026-12-11,20:00,viernes,Av 20 de Noviembre,10,18,0.57,moderado,,tramo
+2026-12-11,20:00,viernes,Av Araucarias,5,16,0.31,congestionado,,tramo
+2026-12-11,20:00,viernes,Av Murillo Vidal,15,16,0.94,fluido,,tramo
+2026-12-11,20:00,viernes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Circuito Presidentes,5,26,0.19,congestionado,,tramo
+2026-12-11,20:00,viernes,Blvd Las Trancas,50,68,0.74,moderado,,tramo
+2026-12-11,20:00,viernes,Camino Antiguo Coatepec,40,45,0.88,fluido,,tramo
+2026-12-11,20:00,viernes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Zona UV,15,19,0.78,fluido,,tramo
+2026-12-11,20:00,viernes,Banderilla,45,58,0.77,fluido,,tramo
+2026-12-11,20:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Casa Blanca,30,40,0.75,fluido,,tramo
+2026-12-11,20:00,viernes,Los Sauces,15,28,0.54,moderado,,tramo
+2026-12-11,20:00,viernes,Sumidero,10,11,0.93,fluido,,tramo
+2026-12-11,20:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-11,20:00,viernes,Salida Coatepec,30,34,0.89,fluido,,tramo
+2026-12-11,20:00,viernes,Terminal CAXA,10,25,0.4,congestionado,,tramo
+2026-12-11,20:00,viernes,Av Federalismo,5,22,0.23,congestionado,,tramo
