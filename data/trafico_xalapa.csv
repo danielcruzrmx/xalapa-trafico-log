@@ -46045,3 +46045,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-11,20:00,viernes,Salida Coatepec,30,34,0.89,fluido,,tramo
 2026-12-11,20:00,viernes,Terminal CAXA,10,25,0.4,congestionado,,tramo
 2026-12-11,20:00,viernes,Av Federalismo,5,22,0.23,congestionado,,tramo
+2026-12-11,21:00,viernes,Centro,5,16,0.32,congestionado,,tramo
+2026-12-11,21:00,viernes,Av Lazaro Cardenas,55,55,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Av Avila Camacho,10,27,0.37,congestionado,,tramo
+2026-12-11,21:00,viernes,Av Rebsamen,10,18,0.55,moderado,,tramo
+2026-12-11,21:00,viernes,Av Xalapa,20,30,0.66,moderado,,tramo
+2026-12-11,21:00,viernes,Av Americas,20,24,0.85,fluido,,tramo
+2026-12-11,21:00,viernes,Av 20 de Noviembre,10,16,0.62,moderado,,tramo
+2026-12-11,21:00,viernes,Av Araucarias,25,30,0.83,fluido,,tramo
+2026-12-11,21:00,viernes,Av Murillo Vidal,5,10,0.49,congestionado,,tramo
+2026-12-11,21:00,viernes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Circuito Presidentes,10,53,0.19,congestionado,,tramo
+2026-12-11,21:00,viernes,Blvd Las Trancas,30,71,0.42,congestionado,,tramo
+2026-12-11,21:00,viernes,Camino Antiguo Coatepec,40,42,0.95,fluido,,tramo
+2026-12-11,21:00,viernes,Camino al Sumidero,20,26,0.76,fluido,,tramo
+2026-12-11,21:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Banderilla,35,47,0.75,fluido,,tramo
+2026-12-11,21:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Casa Blanca,40,40,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Los Sauces,20,27,0.74,moderado,,tramo
+2026-12-11,21:00,viernes,Sumidero,10,11,0.94,fluido,,tramo
+2026-12-11,21:00,viernes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-11,21:00,viernes,Terminal CAXA,15,24,0.63,moderado,,tramo
+2026-12-11,21:00,viernes,Av Federalismo,15,25,0.61,moderado,,tramo
