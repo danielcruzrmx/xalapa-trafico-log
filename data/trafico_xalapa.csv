@@ -47475,3 +47475,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-15,13:00,martes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-15,13:00,martes,Terminal CAXA,15,22,0.69,moderado,,tramo
 2026-12-15,13:00,martes,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Centro,5,16,0.32,congestionado,,tramo
+2026-12-15,14:00,martes,Av Lazaro Cardenas,20,67,0.3,congestionado,,tramo
+2026-12-15,14:00,martes,Av Avila Camacho,5,29,0.17,congestionado,,tramo
+2026-12-15,14:00,martes,Av Rebsamen,10,30,0.33,congestionado,,tramo
+2026-12-15,14:00,martes,Av Xalapa,10,31,0.32,congestionado,,tramo
+2026-12-15,14:00,martes,Av Americas,15,24,0.62,moderado,,tramo
+2026-12-15,14:00,martes,Av 20 de Noviembre,5,18,0.28,congestionado,,tramo
+2026-12-15,14:00,martes,Av Araucarias,5,17,0.3,congestionado,,tramo
+2026-12-15,14:00,martes,Av Murillo Vidal,10,19,0.54,moderado,,tramo
+2026-12-15,14:00,martes,Av Ruiz Cortines,30,32,0.93,fluido,,tramo
+2026-12-15,14:00,martes,Circuito Presidentes,20,43,0.47,congestionado,,tramo
+2026-12-15,14:00,martes,Blvd Las Trancas,30,64,0.47,congestionado,,tramo
+2026-12-15,14:00,martes,Camino Antiguo Coatepec,40,43,0.94,fluido,,tramo
+2026-12-15,14:00,martes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Plaza Americas,50,71,0.7,moderado,,tramo
+2026-12-15,14:00,martes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Banderilla,30,49,0.61,moderado,,tramo
+2026-12-15,14:00,martes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Casa Blanca,20,36,0.55,moderado,,tramo
+2026-12-15,14:00,martes,Los Sauces,15,16,0.94,fluido,,tramo
+2026-12-15,14:00,martes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-15,14:00,martes,Salida Coatepec,25,30,0.84,fluido,,tramo
+2026-12-15,14:00,martes,Terminal CAXA,5,23,0.22,congestionado,,tramo
+2026-12-15,14:00,martes,Av Federalismo,10,21,0.47,congestionado,,tramo
