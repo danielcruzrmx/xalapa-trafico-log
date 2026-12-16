@@ -47839,3 +47839,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-16,10:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-16,10:00,miercoles,Terminal CAXA,20,20,1.0,fluido,,tramo
 2026-12-16,10:00,miercoles,Av Federalismo,10,18,0.55,moderado,,tramo
+2026-12-16,11:00,miercoles,Centro,15,15,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Av Lazaro Cardenas,40,61,0.66,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Avila Camacho,15,29,0.52,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Rebsamen,10,13,0.76,fluido,,tramo
+2026-12-16,11:00,miercoles,Av Xalapa,25,32,0.78,fluido,,tramo
+2026-12-16,11:00,miercoles,Av Americas,15,26,0.57,moderado,,tramo
+2026-12-16,11:00,miercoles,Av 20 de Noviembre,15,21,0.71,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Araucarias,15,22,0.68,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Murillo Vidal,10,17,0.58,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Circuito Presidentes,15,45,0.33,congestionado,,tramo
+2026-12-16,11:00,miercoles,Blvd Las Trancas,60,62,0.96,fluido,,tramo
+2026-12-16,11:00,miercoles,Camino Antiguo Coatepec,45,45,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Plaza Americas,60,67,0.9,fluido,,tramo
+2026-12-16,11:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Banderilla,35,47,0.75,fluido,,tramo
+2026-12-16,11:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Casa Blanca,20,35,0.57,moderado,,tramo
+2026-12-16,11:00,miercoles,Los Sauces,5,29,0.17,congestionado,,tramo
+2026-12-16,11:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-16,11:00,miercoles,Terminal CAXA,15,21,0.7,moderado,,tramo
+2026-12-16,11:00,miercoles,Av Federalismo,15,23,0.65,moderado,,tramo
