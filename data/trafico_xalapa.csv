@@ -48099,3 +48099,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-16,20:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-16,20:00,miercoles,Terminal CAXA,10,16,0.62,moderado,,tramo
 2026-12-16,20:00,miercoles,Av Federalismo,5,22,0.23,congestionado,,tramo
+2026-12-16,21:00,miercoles,Centro,15,19,0.8,fluido,,tramo
+2026-12-16,21:00,miercoles,Av Lazaro Cardenas,45,57,0.79,fluido,,tramo
+2026-12-16,21:00,miercoles,Av Avila Camacho,15,29,0.51,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Rebsamen,10,18,0.56,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Xalapa,20,30,0.66,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Americas,25,25,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Av 20 de Noviembre,15,23,0.66,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Araucarias,15,21,0.71,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Murillo Vidal,5,11,0.44,congestionado,,tramo
+2026-12-16,21:00,miercoles,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Circuito Presidentes,25,45,0.56,moderado,,tramo
+2026-12-16,21:00,miercoles,Blvd Las Trancas,60,60,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Camino Antiguo Coatepec,35,38,0.93,fluido,,tramo
+2026-12-16,21:00,miercoles,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Plaza Americas,45,65,0.69,moderado,,tramo
+2026-12-16,21:00,miercoles,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Banderilla,50,62,0.81,fluido,,tramo
+2026-12-16,21:00,miercoles,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Casa Blanca,35,40,0.87,fluido,,tramo
+2026-12-16,21:00,miercoles,Los Sauces,20,28,0.71,moderado,,tramo
+2026-12-16,21:00,miercoles,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-16,21:00,miercoles,Terminal CAXA,10,18,0.56,moderado,,tramo
+2026-12-16,21:00,miercoles,Av Federalismo,25,25,1.0,fluido,,tramo
