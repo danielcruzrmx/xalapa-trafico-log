@@ -48957,3 +48957,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-18,19:00,viernes,Salida Coatepec,30,32,0.95,fluido,,tramo
 2026-12-18,19:00,viernes,Terminal CAXA,10,17,0.58,moderado,,tramo
 2026-12-18,19:00,viernes,Av Federalismo,5,23,0.22,congestionado,,tramo
+2026-12-18,20:00,viernes,Centro,5,14,0.37,congestionado,,tramo
+2026-12-18,20:00,viernes,Av Lazaro Cardenas,35,56,0.63,moderado,,tramo
+2026-12-18,20:00,viernes,Av Avila Camacho,5,20,0.25,congestionado,,tramo
+2026-12-18,20:00,viernes,Av Rebsamen,10,14,0.69,moderado,,tramo
+2026-12-18,20:00,viernes,Av Xalapa,20,33,0.61,moderado,,tramo
+2026-12-18,20:00,viernes,Av Americas,15,23,0.65,moderado,,tramo
+2026-12-18,20:00,viernes,Av 20 de Noviembre,15,24,0.63,moderado,,tramo
+2026-12-18,20:00,viernes,Av Araucarias,10,29,0.35,congestionado,,tramo
+2026-12-18,20:00,viernes,Av Murillo Vidal,15,18,0.82,fluido,,tramo
+2026-12-18,20:00,viernes,Av Ruiz Cortines,25,33,0.76,fluido,,tramo
+2026-12-18,20:00,viernes,Circuito Presidentes,5,28,0.18,congestionado,,tramo
+2026-12-18,20:00,viernes,Blvd Las Trancas,10,62,0.16,congestionado,,tramo
+2026-12-18,20:00,viernes,Camino Antiguo Coatepec,40,44,0.91,fluido,,tramo
+2026-12-18,20:00,viernes,Camino al Sumidero,20,27,0.74,moderado,,tramo
+2026-12-18,20:00,viernes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-18,20:00,viernes,Plaza Americas,50,71,0.7,moderado,,tramo
+2026-12-18,20:00,viernes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-18,20:00,viernes,Banderilla,30,48,0.62,moderado,,tramo
+2026-12-18,20:00,viernes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-18,20:00,viernes,Casa Blanca,25,37,0.67,moderado,,tramo
+2026-12-18,20:00,viernes,Los Sauces,5,33,0.15,congestionado,,tramo
+2026-12-18,20:00,viernes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-18,20:00,viernes,Salida Veracruz,60,78,0.77,fluido,,tramo
+2026-12-18,20:00,viernes,Salida Coatepec,25,27,0.91,fluido,,tramo
+2026-12-18,20:00,viernes,Terminal CAXA,10,17,0.6,moderado,,tramo
+2026-12-18,20:00,viernes,Av Federalismo,5,23,0.22,congestionado,,tramo
