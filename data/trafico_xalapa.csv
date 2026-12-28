@@ -52857,3 +52857,29 @@ fecha_local,hora_local,dia_semana,zona,current_speed_kmph,free_flow_kmph,ratio,n
 2026-12-28,11:00,lunes,Salida Coatepec,30,30,1.0,fluido,,tramo
 2026-12-28,11:00,lunes,Terminal CAXA,20,22,0.92,fluido,,tramo
 2026-12-28,11:00,lunes,Av Federalismo,25,25,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Centro,5,17,0.3,congestionado,,tramo
+2026-12-28,12:00,lunes,Av Lazaro Cardenas,45,66,0.68,moderado,,tramo
+2026-12-28,12:00,lunes,Av Avila Camacho,25,27,0.91,fluido,,tramo
+2026-12-28,12:00,lunes,Av Rebsamen,10,11,0.91,fluido,,tramo
+2026-12-28,12:00,lunes,Av Xalapa,20,36,0.55,moderado,,tramo
+2026-12-28,12:00,lunes,Av Americas,25,27,0.94,fluido,,tramo
+2026-12-28,12:00,lunes,Av 20 de Noviembre,10,22,0.46,congestionado,,tramo
+2026-12-28,12:00,lunes,Av Araucarias,10,23,0.44,congestionado,,tramo
+2026-12-28,12:00,lunes,Av Murillo Vidal,15,19,0.77,fluido,,tramo
+2026-12-28,12:00,lunes,Av Ruiz Cortines,30,30,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Circuito Presidentes,40,43,0.93,fluido,,tramo
+2026-12-28,12:00,lunes,Blvd Las Trancas,60,60,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Camino Antiguo Coatepec,40,43,0.92,fluido,,tramo
+2026-12-28,12:00,lunes,Camino al Sumidero,25,25,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Xalapa 2000,25,25,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Plaza Americas,70,70,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Zona UV,15,15,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Banderilla,50,60,0.84,fluido,,tramo
+2026-12-28,12:00,lunes,El Castillo,15,15,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Casa Blanca,25,35,0.72,moderado,,tramo
+2026-12-28,12:00,lunes,Los Sauces,25,34,0.74,moderado,,tramo
+2026-12-28,12:00,lunes,Sumidero,10,10,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Salida Veracruz,95,95,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Salida Coatepec,30,30,1.0,fluido,,tramo
+2026-12-28,12:00,lunes,Terminal CAXA,20,24,0.84,fluido,,tramo
+2026-12-28,12:00,lunes,Av Federalismo,15,23,0.64,moderado,,tramo
